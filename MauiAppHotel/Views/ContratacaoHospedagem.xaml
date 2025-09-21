@@ -47,14 +47,19 @@
                 </Grid>
 
                 <Picker x:Name="pck_quarto"
-                        Title="Selecione sua Acomodação:" 
+                        Title="Selecione sua Acomodação:" FontSize="Subtitle"
+                        TextColor="{StaticResource Primary}"
                         ItemDisplayBinding="{Binding Descricao}"/>
+                
                 <Frame Padding="10"
                        Margin="10" >
-                    <VerticalStackLayout>
+                    <VerticalStackLayout Spacing="10">
                         
-                        <Label Text="Período da Estadia:" />
-                        <HorizontalStackLayout>
+                        <Label Text="Período da Estadia:" 
+                               TextTransform="Uppercase"
+                               FontSize="Subtitle"
+                               TextColor="{StaticResource Primary}"/>
+                        <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
 
                             <Label Text="Check-In:" />
                             <DatePicker x:Name="dtpck_checkin"
@@ -63,7 +68,7 @@
                             
                         </HorizontalStackLayout>
 
-                        <HorizontalStackLayout>
+                        <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
 
                             <Label Text="Check-out:" />
                             <DatePicker x:Name="dtpck_checkout"
